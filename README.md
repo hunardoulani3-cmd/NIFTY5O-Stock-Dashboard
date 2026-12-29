@@ -1,4 +1,4 @@
-# NIFTY5O-Stock-Dashboard
+# NIFTY50-Stock-Dashboard
 
 As someone with a keen interest in finance, I've been trying to connect the theoretical side of equity analysis with practical, hands-on tools. This small project was a step in that direction.
 
